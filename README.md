@@ -21,7 +21,7 @@ An AI-assisted condition-monitoring project involving vibration data acquisition
 
 A mechanical design project exploring energy recovery from vehicle suspension systems, supported by AI-assisted research, engineering calculations and interactive design exploration.
 
-[**Explore Regenerative Shock Absorber Workflow and a calculator made using Claude for engineering design here→**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/9879f2f8ae14084765b0d315620e64a34d0d4acd/Regenerative%20Shock%20Absorber.md)
+[**Explore Regenerative Shock Absorber Workflow and a calculator made using Claude for engineering design here→**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/473e4838dc208aafbba25f769ab2bb529ccedbb2/Regenerative%20Shock%20Absorber.md)
 
 **AI Applications:**
 - Concept exploration and technical brainstorming
