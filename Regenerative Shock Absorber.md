@@ -15,7 +15,7 @@ An ongoing final-year project exploring the conversion of mechanical energy from
 
 **Application:** Regenerative Shock Absorber Design Calculator
 
-[**Launch Interactive Calculator →**](https://claude.ai/artifact/L2EYTuWov9KuyTrmrEjQtD)
+[**Launch Interactive Calculator →**](https://aahana03.github.io/AI-Assisted-Development-Workflow/demos/shock-absorber-calculator/)
 
 An interactive engineering calculator was developed with Claude to explore how changes in selected gear-design parameters and frequency values influence the calculated factor of safety and generator shaft torque.
 
