@@ -62,7 +62,7 @@ Google Colab was used as the primary environment for Arduino and Python-based im
 
 - Implemented and compared multiple classification algorithms, including K-Nearest Neighbours (KNN) and Support Vector Classifier (SVC).
 - Evaluated model predictions using confusion matrices and comparisons between actual and predicted labels.
-- Identified a class-wise prediction issue with SVC: despite showing higher overall accuracy, it incorrectly classified healthy samples as faulty in the imbalanced experimental dataset.
+- Identified a class-wise prediction issue with tuned SVC: despite showing higher overall accuracy, it incorrectly classified healthy samples as faulty in the imbalanced experimental dataset.
 - Analysed the prediction results rather than relying solely on overall accuracy, and selected KNN as the more suitable model based on its classification behaviour.
 
 #### 5. Interactive Visualisation Dashboard
