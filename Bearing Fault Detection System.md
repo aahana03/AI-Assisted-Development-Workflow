@@ -22,7 +22,7 @@ AI tools were used throughout this project, from initial ideation and system arc
 
 #### 1. Interactive Bearing Fault Visualisation Dashboard
 
-[**Launch Live Dashboard →**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/312d8ee6a2b93baf584f1fa300161de16294c679/Bearing%20fault%20severity%20explorer.html)
+[**Launch Live Dashboard →**](https://aahana03.github.io/AI-Assisted-Development-Workflow/demos/bearing-dashboard/)
 
 An interactive application developed with Claude to explore representative changes in bearing vibration signals across different fault-severity levels.
 
