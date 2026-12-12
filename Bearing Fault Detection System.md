@@ -11,7 +11,7 @@ AI tools were used throughout this project, from initial ideation and system arc
 
 An interactive application developed with Claude to explore representative changes in bearing vibration signals across different fault-severity levels.
 
-[Bearing Fault Dashboard](images/dashboard.png)
+[Bearing Fault Dashboard](Bearing fault severity dashboard.jpg)
 
 
 #### 2. Experimental Results and Model Evaluation
