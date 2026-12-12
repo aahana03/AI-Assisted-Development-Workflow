@@ -8,7 +8,7 @@ This repository documents the application of Artificial Intelligence tools in tw
 
 An AI-assisted condition-monitoring project involving vibration data acquisition, signal processing and machine-learning-based classification of bearing conditions.
 
-[**Explore Bearing Fault Detection Workflow and Interactive dashboard prepared using Claude here→**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/90b762524c47a8c22f1536674523bb1b8285790e/Bearing%20Fault%20Detection%20System.md)
+[**Explore Bearing Fault Detection Workflow and Interactive dashboard prepared using Claude here→**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/01dff4aa953ea5f011ec08e11f712eac970504f2/Bearing%20Fault%20Detection%20System.md)
 
 **AI Applications:**
 - Project ideation and system architecture
