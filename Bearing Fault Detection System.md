@@ -5,7 +5,7 @@ AI tools were used throughout this project, from initial ideation and system arc
 
 ## Contents
 
-1. [Interactive Dashboard](#1-interactive-dashboard)
+1. [Interactive Dashboard](#1-Interactive-Bearing-Fault-Visualisation-Dashboard)
 2. [Experimental Results and Model Evaluation](#2-experimental-results-and-model-evaluation)
 3. [Project Ideation and System Architecture](#3-project-ideation-and-system-architecture)
 4. [Code Development and System Implementation](#4-code-development-and-system-implementation)
