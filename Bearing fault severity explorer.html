@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bearing fault severity explorer</title>
+<meta name="claude:search" content="Interactive demo of healthy versus faulty rolling element bearing vibration signals. A slider changes fault severity from healthy to critical and updates a time-domain waveform, a frequency spectrum with fault-frequency peaks, and statistics such as kurtosis and RMS. Clean, light and dark themed engineering portfolio page; similar to a condition monitoring or predictive maintenance dashboard.">
+<style>
+:root{--bg:#f6f7f4;--surface:#ffffff;--ink:#1c2420;--mute:#5d6862;--line:#d9ddd6;--ok:#0f7a5c;--bad:#c4471f;--ok-a:rgba(15,122,92,.16);--bad-a:rgba(196,71,31,.16);--grid:rgba(0,0,0,.07);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121815;--surface:#1b231f;--ink:#e8ede9;--mute:#9aa7a0;--line:#2e3a34;--ok:#3fc79c;--bad:#f0825a;--ok-a:rgba(63,199,156,.2);--bad-a:rgba(240,130,90,.2);--grid:rgba(255,255,255,.08);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121815;--surface:#1b231f;--ink:#e8ede9;--mute:#9aa7a0;--line:#2e3a34;--ok:#3fc79c;--bad:#f0825a;--ok-a:rgba(63,199,156,.2);--bad-a:rgba(240,130,90,.2);--grid:rgba(255,255,255,.08);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 20px 48px}
+h1{font:600 clamp(26px,4.5vw,40px)/1.15 Georgia,"Times New Roman",serif;margin:0 0 10px;letter-spacing:-.01em}
+.lede{color:var(--mute);max-width:62ch;margin:0 0 28px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-bottom:16px}
+.ctrl label{font-weight:600}
+input[type=range]{flex:1 1 220px;min-width:160px;accent-color:var(--bad)}
+#stage{font-weight:600;min-width:11ch}
+.key{display:flex;gap:18px;margin-left:auto;font-size:14px;color:var(--mute)}
+.key i{display:inline-block;width:22px;height:0;border-top:3px solid;vertical-align:middle;margin-right:6px}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:720px){.charts{grid-template-columns:minmax(0,1fr)}.key{margin-left:0}}
+h2{font-size:16px;margin:0 0 2px}
+.cap{font-size:14px;color:var(--mute);margin:0 0 8px}
+.box{position:relative;height:260px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.stat b{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.vals{display:flex;justify-content:space-between;font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.vals .h{color:var(--ok)}.vals .f{color:var(--bad)}
+.stat small{color:var(--mute);font-size:12px}
+.notes{margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:720px){.notes{grid-template-columns:minmax(0,1fr)}}
+.notes p{margin:0;color:var(--mute);font-size:15px}
+.notes strong{color:var(--ink)}
+footer{margin-top:28px;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<h1>What a failing bearing looks like in vibration data</h1>
+<p class="lede">Move the slider to grow a defect on the outer race of a rolling element bearing. The healthy signal stays flat and noisy. The faulty one develops sharp, repeating impacts and a clear peak at the fault frequency, which is the pattern machine learning models learn to detect.</p>
+
+<div class="panel">
+  <div class="ctrl">
+    <label for="sev">Fault severity</label>
+    <input type="range" id="sev" min="0" max="4" step="1" value="2" aria-describedby="stage">
+    <span id="stage" aria-live="polite"></span>
+    <span class="key"><span><i style="border-color:var(--ok)"></i>Healthy</span><span><i style="border-color:var(--bad);border-top-style:dashed"></i>Faulty</span></span>
+  </div>
+  <div class="charts">
+    <div>
+      <h2>Time domain</h2>
+      <p class="cap">Vibration amplitude over 50 ms</p>
+      <div class="box"><canvas id="tc" role="img" aria-label="Time-domain vibration waveform. The healthy bearing shows low-level random noise. The faulty bearing shows repeating high-amplitude impacts that grow with severity.">Healthy: low random noise. Faulty: repeating impulse spikes.</canvas></div>
+    </div>
+    <div>
+      <h2>Frequency domain</h2>
+      <p class="cap">Spectrum up to 500 Hz, fault frequency at 87 Hz</p>
+      <div class="box"><canvas id="fc" role="img" aria-label="Frequency spectrum. The healthy bearing has a flat noise floor. The faulty bearing shows peaks at 87 hertz and its harmonics that grow with severity.">Healthy: flat floor. Faulty: peaks at 87 Hz and harmonics.</canvas></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>RMS (g)</b><div class="vals"><span class="h" id="r-h"></span><span class="f" id="r-f"></span></div><small>overall vibration energy</small></div>
+    <div class="stat"><b>Kurtosis</b><div class="vals"><span class="h" id="k-h"></span><span class="f" id="k-f"></span></div><small>about 3 when healthy</small></div>
+    <div class="stat"><b>Crest factor</b><div class="vals"><span class="h" id="c-h"></span><span class="f" id="c-f"></span></div><small>peak divided by RMS</small></div>
+    <div class="stat"><b>Energy at 87 Hz</b><div class="vals"><span class="h" id="b-h"></span><span class="f" id="b-f"></span></div><small>fault frequency amplitude</small></div>
+  </div>
+</div>
+
+<div class="notes">
+  <p><strong>Time domain.</strong> Each spike is a rolling element striking the defect. Kurtosis and crest factor rise quickly because they respond to isolated impacts, which makes them good early warning features.</p>
+  <p><strong>Frequency domain.</strong> The impacts repeat at a rate set by bearing geometry and shaft speed. That rate shows up as a peak at the fault frequency and its multiples, a signature a classifier can use directly.</p>
+</div>
+<footer>Signals are simulated for illustration (12 kHz sampling, outer race fault frequency 87 Hz) and are not measurements from a real machine. Part of a seminar on predictive maintenance of rolling element bearings using machine learning.</footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+var SR=12000,N=2048,F0=87,PER=SR/F0,TN=600,FB=86;
+var NAMES=['Healthy','Stage 1: early','Stage 2: developing','Stage 3: severe','Stage 4: critical'];
+var NOISE=[0.12,0.13,0.15,0.18,0.22],IMP=[0,0.3,0.65,1.1,1.8],WID=[3,3.5,4,5,6];
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function gauss(r){var u=r()||1e-9,v=r()||1e-9;return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
+function make(sev){
+  var rh=rng(11),rf=rng(29),h=[],f=[],i;
+  for(i=0;i<N;i++){h.push(gauss(rh)*0.12);f.push(gauss(rf)*NOISE[sev])}
+  if(sev>0){for(var p=PER*0.4;p<N;p+=PER){for(var w=-14;w<=14;w++){var x=Math.round(p)+w;if(x>=0&&x<N)f[x]+=IMP[sev]*Math.exp(-0.5*Math.pow(w/WID[sev],2))*(w<0?0.6:1)}}}
+  return{h:h,f:f}
+}
+function dft(s){var o=[],L=s.length;for(var k=0;k<FB;k++){var re=0,im=0;for(var n=0;n<L;n++){var a=2*Math.PI*k*n/L;re+=s[n]*Math.cos(a);im-=s[n]*Math.sin(a)}o.push(Math.sqrt(re*re+im*im)/L*2)}return o}
+function stats(s){var m=s.reduce(function(a,v){return a+v},0)/s.length,m2=0,m4=0,pk=0,sq=0;s.forEach(function(v){var d=v-m;m2+=d*d;m4+=d*d*d*d;sq+=v*v;if(Math.abs(v)>pk)pk=Math.abs(v)});m2/=s.length;m4/=s.length;var rms=Math.sqrt(sq/s.length);return{rms:rms,k:m4/(m2*m2),cf:pk/rms}}
+var dark=matchMedia('(prefers-color-scheme: dark)');
+function css(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+var tl=[],fl=[];for(var i=0;i<TN;i++)tl.push((i/SR*1000).toFixed(1));
+for(var k=0;k<FB;k++)fl.push(Math.round(k*SR/N));
+var tc,fc;
+function opts(xt,yt){var g=css('--grid'),m=css('--mute');return{responsive:true,maintainAspectRatio:false,animation:{duration:250},plugins:{legend:{display:false},tooltip:{enabled:false}},scales:{x:{grid:{color:g},ticks:{color:m,maxTicksLimit:6,font:{size:11}},title:{display:true,text:xt,color:m,font:{size:11}}},y:{grid:{color:g},ticks:{color:m,maxTicksLimit:5,font:{size:11}},title:{display:true,text:yt,color:m,font:{size:11}}}}}}
+function build(){
+  if(tc)tc.destroy();if(fc)fc.destroy();
+  var ok=css('--ok'),bad=css('--bad'),oka=css('--ok-a'),bada=css('--bad-a');
+  tc=new Chart(document.getElementById('tc'),{type:'line',data:{labels:tl,datasets:[{data:[],borderColor:ok,borderWidth:1.4,pointRadius:0,tension:0},{data:[],borderColor:bad,borderWidth:1.4,borderDash:[5,3],pointRadius:0,tension:0}]},options:opts('time (ms)','amplitude (g)')});
+  var fo=opts('frequency (Hz)','magnitude');
+  fc=new Chart(document.getElementById('fc'),{type:'bar',data:{labels:fl,datasets:[{data:[],backgroundColor:oka,borderColor:ok,borderWidth:1},{data:[],backgroundColor:bada,borderColor:bad,borderWidth:1}]},options:fo});
+  render()
+}
+function render(){
+  var sev=+document.getElementById('sev').value,d=make(sev);
+  tc.data.datasets[0].data=d.h.slice(0,TN);tc.data.datasets[1].data=d.f.slice(0,TN);
+  var hf=dft(d.h),ff=dft(d.f);
+  fc.data.datasets[0].data=hf;fc.data.datasets[1].data=ff;
+  tc.update();fc.update();
+  var a=stats(d.h),b=stats(d.f),bi=Math.round(F0*N/SR);
+  function set(id,v,n){document.getElementById(id).textContent=v.toFixed(n)}
+  set('r-h',a.rms,2);set('r-f',b.rms,2);set('k-h',a.k,1);set('k-f',b.k,1);set('c-h',a.cf,1);set('c-f',b.cf,1);
+  set('b-h',Math.max(hf[bi-1],hf[bi],hf[bi+1]),3);set('b-f',Math.max(ff[bi-1],ff[bi],ff[bi+1]),3);
+  document.getElementById('stage').textContent=NAMES[sev]
+}
+document.getElementById('sev').addEventListener('input',render);
+dark.addEventListener('change',build);
+build();
+</script>
+</body>
+</html>
