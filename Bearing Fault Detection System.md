@@ -12,7 +12,7 @@ AI tools were used throughout this project, from initial ideation and system arc
    2. [Code Development and System Implementation](#2-Code-Development-and-System-Implementation)
    3. [Research Analysis and Signal Processing](#3-Research-Analysis-and-Signal-Processing)
    4. [Machine Learning Model Evaluation](#4-Machine-Learning-Model-Evaluation)
-   5. [Interactive Visualisation Dashboard](#5-Interactive-Visualisation-Dashboard)
+   5. [Dashboard Development and Visualisation](#5-Dashboard-Development-and-Visualisation)
    6. [My Involvement and Engineering Assessment](#6-My-Involvement-and-Engineering-Assessment)
 
 
@@ -49,7 +49,7 @@ Google Colab was used as the primary environment for Arduino and Python-based im
 
 - **Data Acquisition and Transmission:** Used Google Colab for code generation and refinement for vibration data collection, ESP32-based data transmission and data storage.
 - **Iterative Development:** Provided prompts describing the required functionality, tested generated code and refined the implementation through successive iterations.
-- **Data Analysis and Visualisation:** Used Python in Google Colab to generate RMS variation plots, heatmaps and confusion matrices for analysing experimental results. Arduino was used for data acquisition and storage.
+- **Data Analysis and Visualisation:** Used Python in Google Colab to generate RMS variation plots, heatmaps and confusion matrices for analysing experimental results. Claude was used to generate Arduino code for data acquisition and storage.
 
 #### 3. Research Analysis and Signal Processing
 
@@ -65,7 +65,7 @@ Google Colab was used as the primary environment for Arduino and Python-based im
 - Identified a class-wise prediction issue with tuned SVC: despite showing higher overall accuracy, it incorrectly classified healthy samples as faulty in the imbalanced experimental dataset.
 - Analysed the prediction results rather than relying solely on overall accuracy, and selected KNN as the more suitable model based on its classification behaviour.
 
-#### 5. Interactive Visualisation Dashboard
+#### 5. Dashboard Development and Visualisation
 
 **Application:** Bearing Fault Visualisation Dashboard
 
@@ -83,7 +83,7 @@ AI tools were used as development and learning aids, while the project requireme
 
 My involvement included:
 
-- Building the test rig for the experiment.
+- Building the test rig for experimental data acquisition.
 - Directing AI-assisted development through iterative prompting and testing.
 - Adapting existing machine-learning knowledge to the project's requirements.
 - Studying and applying concepts from technical literature.
