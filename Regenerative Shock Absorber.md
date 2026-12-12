@@ -1,15 +1,13 @@
-Regenerative Shock Absorber: AI-Assisted Engineering Workflow
+# Regenerative Shock Absorber: AI-Assisted Engineering Workflow
 
+An ongoing final-year project exploring the conversion of mechanical energy from suspension motion into electrical energy using a rack-and-pinion mechanism coupled with a Mechanical Motion Rectifier (MMR).
+
+**Current progress:** Theoretical modelling, component selection and CAD development completed to the current stage. FEA is underway.
 
 ## Contents
 
-1. [Interactive Design Calculator](#1-interactive-design-calculator)
-2. [Engineering Project Overview](#2-engineering-project-overview)
-3. [Project Ideation and Research Analysis](#3-project-ideation-and-research-analysis)
-4. [AI-Assisted Calculator Development](#4-ai-assisted-calculator-development)
-5. [Design Parameter Exploration](#5-design-parameter-exploration)
-6. [My Involvement and Engineering Assessment](#6-my-involvement-and-engineering-assessment)
-7. [Assumptions and Limitations](#7-assumptions-and-limitations)
+1. [Interactive Design Calculator](#1-Interactive-Design-Calculator)
+2. [AI Assisted Engineering Workflow](#2-AI-Assisted-Engineering-Workflow)
 
 ---
 
@@ -22,3 +20,11 @@ Regenerative Shock Absorber: AI-Assisted Engineering Workflow
 An interactive engineering calculator was developed with Claude to explore how changes in selected gear-design parameters and frequency values influence the calculated factor of safety and generator shaft torque.
 
 ---
+
+## 2. AI Assisted Engineering Workflow
+
+- **SciSpace – Literature Review:** Analysed approximately 30–60 research papers to extract relevant findings, design approaches and mathematical formulations.
+
+- **Claude – Engineering Research and Problem-Solving:** Helped consolidate information across research papers, interpret mechanism diagrams, understand unfamiliar concepts, compare different regenerative shock absorber configurations and narrow down the project scope. It also helped simplify complex mathematical formulations, identify relevant equations and interpret reference diagrams for CAD development.
+
+- **My Engineering Contribution:** Evaluated the available mechanisms against project constraints and selected the rack-and-pinion MMR configuration. Identified input conditions from published research, obtained component specifications from manufacturer catalogues, and applied the relevant equations for theoretical modelling and design calculations.
