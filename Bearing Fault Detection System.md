@@ -1,5 +1,5 @@
 
-## Bearing Fault Detection System: AI-Assisted Engineering Workflow
+# Bearing Fault Detection System: AI-Assisted Engineering Workflow
 
 AI tools were used throughout this project, from initial ideation and system architecture to code development, research analysis, signal processing and interactive visualisation.
 
