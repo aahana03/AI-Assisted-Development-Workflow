@@ -26,9 +26,7 @@ The results of the project can be found in the following link.
 
 #### 1. Project Ideation and System Architecture
 
-- Used ChatGPT to explore potential applications of AI in Mechanical Engineering and identify a suitable project direction.
-- Used Claude to develop the initial workflow and architecture of the end-to-end bearing fault detection system.
-- Iteratively refined the system architecture, particularly the data acquisition, transmission, storage and machine-learning pipeline.
+Used Claude to develop the initial workflow and architecture of the end-to-end bearing fault detection system, particularly the data acquisition, transmission, storage and machine-learning pipeline.
 
 #### 2. Code Development and System Implementation
 
