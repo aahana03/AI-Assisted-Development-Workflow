@@ -7,7 +7,7 @@ AI tools were used throughout this project, from initial ideation and system arc
 
 #### 1. Interactive Bearing Fault Visualisation Dashboard
 
-[**Launch Live Dashboard →**](YOUR_WEBSITE_LINK)
+[**Launch Live Dashboard →**](https://claude.ai/artifact/VWjgeg9AydHocCs9PBegLo)
 
 An interactive application developed with Claude to explore representative changes in bearing vibration signals across different fault-severity levels.
 
