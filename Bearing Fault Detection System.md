@@ -7,7 +7,7 @@ AI tools were used throughout this project, from initial ideation and system arc
 
 1. [Interactive Dashboard](#1-interactive-bearing-fault-visualisation-dashboard)
 2. [Experimental Results and Model Evaluation](#2-experimental-results-and-model-evaluation)
-3. [AI-Assisted Development](#3-ai-assisted-development)
+3. [AI-Assisted Development](#3-AI-Assisted-Development)
    1. [Project Ideation and System Architecture](#a-project-ideation-and-system-architecture)
    2. [Code Development and System Implementation](#b-code-development-and-system-implementation)
    3. [Research Analysis and Signal Processing](#5-research-analysis-and-signal-processing)
@@ -36,7 +36,7 @@ The results of the project can be found in the following link.
 
 ---
 
-### AI-Assisted Development
+### AI Assisted Development
 
 #### 1. Project Ideation and System Architecture
 
