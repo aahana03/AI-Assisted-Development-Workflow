@@ -45,11 +45,11 @@ Used Claude to develop the initial workflow and architecture of the end-to-end b
 
 #### 2. Code Development and System Implementation
 
-Google Colab was used as the primary environment for Python-based implementation and code development.
+Google Colab was used as the primary environment for Arduino and Python-based implementation and code development.
 
-- **Data Acquisition and Transmission:** Used Claude-assisted code generation and refinement for vibration data collection, ESP32-based data transmission and data storage.
+- **Data Acquisition and Transmission:** Used Google Colab for code generation and refinement for vibration data collection, ESP32-based data transmission and data storage.
 - **Iterative Development:** Provided prompts describing the required functionality, tested generated code and refined the implementation through successive iterations.
-- **Data Analysis and Visualisation:** Used Python in Google Colab to generate RMS variation plots, heatmaps and confusion matrices for analysing experimental results.
+- **Data Analysis and Visualisation:** Used Python in Google Colab to generate RMS variation plots, heatmaps and confusion matrices for analysing experimental results. Arduino was used for data acquisition and storage.
 
 #### 3. Research Analysis and Signal Processing
 
