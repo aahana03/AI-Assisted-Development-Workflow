@@ -83,7 +83,7 @@ AI tools were used as development and learning aids, while the project requireme
 
 My involvement included:
 
-- Defining project objectives and required system functionality.
+- Building the test rig for the experiment.
 - Directing AI-assisted development through iterative prompting and testing.
 - Adapting existing machine-learning knowledge to the project's requirements.
 - Studying and applying concepts from technical literature.
