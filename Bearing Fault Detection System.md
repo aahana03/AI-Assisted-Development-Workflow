@@ -34,7 +34,6 @@ The results of the project can be found in the following link.
 
 Google Colab was used as the primary environment for Python-based implementation and code development.
 
-- **Machine Learning:** Adapted foundational machine-learning code from an IIT Madras online course to suit the project's bearing fault classification requirements.
 - **Data Acquisition and Transmission:** Used Claude-assisted code generation and refinement for vibration data collection, ESP32-based data transmission and data storage.
 - **Iterative Development:** Provided prompts describing the required functionality, tested generated code and refined the implementation through successive iterations.
 - **Data Analysis and Visualisation:** Used Python in Google Colab to generate RMS variation plots, heatmaps and confusion matrices for analysing experimental results.
