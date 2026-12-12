@@ -10,9 +10,10 @@ AI tools were used throughout this project, from initial ideation and system arc
 3. AI-Assisted Development
    1. [Project Ideation and System Architecture](#1-Project-Ideation-and-System-Architecture)
    2. [Code Development and System Implementation](#2-Code-Development-and-System-Implementation)
-   3. [Research Analysis and Signal Processing](#5-Research-Analysis-and-Signal-Processing)
-   4. [Machine Learning Model Evaluation](#6-Machine-Learning-Model-Evaluation)
-   5. [My Involvement and Engineering Assessment](#7-My-Involvement-and-Engineering-Assessment)
+   3. [Research Analysis and Signal Processing](#3-Research-Analysis-and-Signal-Processing)
+   4. [Machine Learning Model Evaluation](#4-Machine-Learning-Model-Evaluation)
+   5. [Interactive Visualisation Dashboard](#5-Interactive-Visualisation-Dashboard)
+   6. [My Involvement and Engineering Assessment](#6-My-Involvement-and-Engineering-Assessment)
 
 
 ---
