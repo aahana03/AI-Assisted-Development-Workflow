@@ -11,17 +11,14 @@ AI tools were used throughout this project, from initial ideation and system arc
 
 An interactive application developed with Claude to explore representative changes in bearing vibration signals across different fault-severity levels.
 
-<!-- Add a screenshot of your dashboard here -->
-<!-- ![Bearing Fault Dashboard](images/dashboard.png) -->
+[Bearing Fault Dashboard](images/dashboard.png)
+
 
 #### 2. Experimental Results and Model Evaluation
 
-| Resource | Description |
-|---|---|
-| [RMS Variation Plots](YOUR_RMS_RESULTS_LINK) | Vibration amplitude analysis across healthy and faulty bearing conditions |
-| [Confusion Matrices and Model Comparisons](YOUR_CONFUSION_MATRIX_LINK) | Actual versus predicted classifications and model evaluation |
-| [Python Implementation (Google Colab)](YOUR_COLAB_LINK) | Data processing, signal analysis and machine-learning implementation |
-
+The results of the project can be found in the following link.
+ 
+[Click on this link to go to project results](https://github.com/aahana03/bearing-fault-detection-vibration-ml/blob/1a94f3e0ca5098a2bb347ba8f72d692cf79b17df/3.%20Experimental_Analysis.md)
 ---
 
 ### AI-Assisted Development
