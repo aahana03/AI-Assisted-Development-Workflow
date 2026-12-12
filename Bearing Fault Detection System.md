@@ -17,8 +17,9 @@ An interactive application developed with Claude to explore representative chang
 #### 2. Experimental Results and Model Evaluation
 
 The results of the project can be found in the following link.
- 
-[**Click on this link to go to project results→**](https://github.com/aahana03/bearing-fault-detection-vibration-ml/blob/1a94f3e0ca5098a2bb347ba8f72d692cf79b17df/3.%20Experimental_Analysis.md)
+
+[**Launch Live Dashboard →**]([https://claude.ai/artifact/VWjgeg9AydHocCs9PBegLo](https://github.com/aahana03/bearing-fault-detection-vibration-ml/blob/1a94f3e0ca5098a2bb347ba8f72d692cf79b17df/3.%20Experimental_Analysis.md))
+
 ---
 
 ### AI-Assisted Development
