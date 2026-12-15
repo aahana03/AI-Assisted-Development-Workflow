@@ -8,7 +8,7 @@ This repository documents the application of Artificial Intelligence tools in tw
 
 An AI-assisted condition-monitoring project involving vibration data acquisition, signal processing and machine-learning-based classification of bearing conditions.
 
-[**Explore Bearing Fault Detection Workflow and Interactive dashboard prepared using Claude here→**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/01dff4aa953ea5f011ec08e11f712eac970504f2/Bearing%20Fault%20Detection%20System.md)
+[**Click here to view the project**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/01dff4aa953ea5f011ec08e11f712eac970504f2/Bearing%20Fault%20Detection%20System.md)
 
 **AI Applications:**
 - Project ideation and system architecture
@@ -21,7 +21,7 @@ An AI-assisted condition-monitoring project involving vibration data acquisition
 
 A mechanical design project exploring energy recovery from vehicle suspension systems, supported by AI-assisted research, engineering calculations and interactive design exploration.
 
-[**Explore Regenerative Shock Absorber Workflow and a calculator made using Claude for engineering design here→**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/473e4838dc208aafbba25f769ab2bb529ccedbb2/Regenerative%20Shock%20Absorber.md)
+[**Click here to view the project**](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/473e4838dc208aafbba25f769ab2bb529ccedbb2/Regenerative%20Shock%20Absorber.md)
 
 **AI Applications:**
 - Concept exploration and technical brainstorming
