@@ -6,7 +6,7 @@ An ongoing final-year project exploring the conversion of mechanical energy from
 
 **The following figure represents the CAD Model of the Regenerative Shock Absorber**
 
-![CAD Model of Regenerative Shock Absorber](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/1983e41075b77eed0bfeb7fb661ea15c9655c786/RSA2.JPG)
+![CAD Model of Regenerative Shock Absorber](https://raw.githubusercontent.com/aahana03/AI-Assisted-Development-Workflow/1983e41075b77eed0bfeb7fb661ea15c9655c786/RSA2.JPG)
 
 ## Contents
 
