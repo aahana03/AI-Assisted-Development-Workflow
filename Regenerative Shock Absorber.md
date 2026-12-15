@@ -4,7 +4,7 @@ An ongoing final-year project exploring the conversion of mechanical energy from
 
 **Current progress:** Theoretical modelling, component selection and CAD development completed to the current stage. FEA is underway.
 
-![Bearing Fault Dashboard](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/040bca6cfe17c993749285cdd615e0f3f66f6f1b/RSA2.JPG)
+![Bearing Fault Dashboard]()
 
 ## Contents
 
