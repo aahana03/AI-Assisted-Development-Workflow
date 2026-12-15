@@ -2,9 +2,11 @@
 
 An ongoing final-year project exploring the conversion of mechanical energy from suspension motion into electrical energy using a rack-and-pinion mechanism coupled with a Mechanical Motion Rectifier (MMR).
 
-**Current progress:** Theoretical modelling, component selection and CAD development completed to the current stage. FEA is underway.
+**Current progress:** Theoretical modelling, component selection and CAD development completed to the current stage. FEA is underway. 
 
-![Bearing Fault Dashboard](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/1983e41075b77eed0bfeb7fb661ea15c9655c786/RSA2.JPG)
+**The following picture shows the CAD Model of the Regenerative Shock Absorber**
+
+![CAD Model of Regenerative Shock Absorber](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/1983e41075b77eed0bfeb7fb661ea15c9655c786/RSA2.JPG)
 
 ## Contents
 
