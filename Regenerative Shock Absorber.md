@@ -4,7 +4,7 @@ An ongoing final-year project exploring the conversion of mechanical energy from
 
 **Current progress:** Theoretical modelling, component selection and CAD development completed to the current stage. FEA is underway. 
 
-**The following picture shows the CAD Model of the Regenerative Shock Absorber**
+**The following figure represents the CAD Model of the Regenerative Shock Absorber**
 
 ![CAD Model of Regenerative Shock Absorber](https://github.com/aahana03/AI-Assisted-Development-Workflow/blob/1983e41075b77eed0bfeb7fb661ea15c9655c786/RSA2.JPG)
 
